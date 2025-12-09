@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Management Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="container">
+
+  <!-- Sidebar -->
+  <aside id="sidebar">
+      <h2>Add New Book</h2>
+
+      <form id="bookForm">
+          <input type="text" id="title" placeholder="Title" required>
+          <input type="text" id="author" placeholder="Author" required>
+          <input type="number" id="price" placeholder="Price" required>
+          <input type="text" id="image" placeholder="Image URL" required>
+
+          <button type="submit">Add Book</button>
+      </form>
+  </aside>
+
+  <!-- Main Area -->
+  <main>
+      <h1>Book List</h1>
+      <div id="bookList"></div>
+  </main>
+
+</div>
+
+<!-- JS -->
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
